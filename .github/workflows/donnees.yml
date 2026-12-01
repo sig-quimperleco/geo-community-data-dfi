@@ -60,7 +60,7 @@ jobs:
       - name: Télécharger et convertir
         id: convert
         env:
-          DEPARTMENTS: ${{ inputs.departments || vars.DFI_DEPARTMENTS || '38 69' }}
+          DEPARTMENTS: ${{ inputs.departments || vars.DFI_DEPARTMENTS || '29' }}
           FORCE: ${{ inputs.force }}
         run: |
           [[ "$DEPARTMENTS" =~ ^[0-9A-Za-z]+( [0-9A-Za-z]+)*$ ]] || { echo "::error::départements invalides : $DEPARTMENTS"; exit 1; }
