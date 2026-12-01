@@ -33,8 +33,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  INTEGRATOR_REPOSITORY: sig-quimperleco/geo-community-integrator-dfi
-  # INTEGRATOR_REPOSITORY: vienne-condrieu-agglomeration/geo-community-integrator-dfi
+  INTEGRATOR_REPOSITORY: vienne-condrieu-agglomeration/geo-community-integrator-dfi
   # Version de l'intégrateur utilisée (tag) : à changer à la main, après avoir lu son CHANGELOG
   INTEGRATOR_VERSION: v0.2.1
 
